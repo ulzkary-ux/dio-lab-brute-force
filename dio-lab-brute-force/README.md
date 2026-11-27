@@ -79,11 +79,7 @@ O estudo mostra que a segurança de autenticação depende de controles em camad
 - Kali Linux: https://www.kali.org/
 - Medusa: http://www.foofus.net/jmk/medusa/medusa.html
 - DVWA: https://github.com/digininja/DVWA
+- 
 - Nmap Reference Guide: https://nmap.org/book/man.html
 - Oracle VirtualBox: https://www.virtualbox.org/manual/
 - OWASP Authentication Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
-
----
-**Autoria:** [adicione seu nome]  
-**Trilha:** Segurança da Informação — DIO  
-**Status:** documentação de estudo; laboratório ainda não executado.
