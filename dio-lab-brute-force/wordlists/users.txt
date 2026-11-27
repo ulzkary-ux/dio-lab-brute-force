@@ -1,0 +1,2 @@
+usuario_teste
+operador_lab
